@@ -1,0 +1,76 @@
+{
+  "info": {
+    "name": "Swap Case (fixed)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Request",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user\": \"spring-projects\",\n  \"repository\": \"spring-boot\",\n  \"webhookUrl\": \"https://webhook.site/SEU-ID\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/requests",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "requests"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Request by ID",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/requests/{{requestId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "requests",
+            "{{requestId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Retry Request",
+      "request": {
+        "method": "POST",
+        "url": {
+          "raw": "{{baseUrl}}/requests/{{requestId}}/retry",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "requests",
+            "{{requestId}}",
+            "retry"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:9090"
+    },
+    {
+      "key": "requestId",
+      "value": "REPLACE_ME"
+    }
+  ]
+}

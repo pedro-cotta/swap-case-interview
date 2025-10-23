@@ -1,0 +1,70 @@
+# ======================================
+# Java / Maven / Spring Boot
+# ======================================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+log/
+logs/
+*.log
+*.class
+*.jar
+*.war
+*.ear
+
+# ======================================
+# IDEs
+# ======================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# VSCode
+.vscode/
+.history/
+
+# NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ======================================
+# OS / System Files
+# ======================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ======================================
+# Environment / Runtime
+# ======================================
+.env
+*.env
+*.pid
+*.seed
+*.swp
+
+# ======================================
+# Temporary / Cache
+# ======================================
+tmp/
+temp/
+*.tmp
+*.bak
+*.old
+*.orig
+.cache/
+.idea_modules/
